@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Movie discovery interface with fictional posters">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a14"/><stop offset="1" stop-color="#12142a"/></linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1f6b"/><stop offset=".55" stop-color="#4a2a8f"/><stop offset="1" stop-color="#0f3a7a"/></linearGradient>
+    <radialGradient id="spot" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#9db4ff" stop-opacity=".55"/><stop offset="1" stop-color="#9db4ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="p1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef4444"/><stop offset="1" stop-color="#7c2d12"/></linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4c1d95"/></linearGradient>
+    <linearGradient id="p4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#9a3412"/></linearGradient>
+    <linearGradient id="p5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#064e3b"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- nav -->
+  <rect x="0" y="0" width="800" height="52" fill="#0a0a14" fill-opacity=".9"/>
+  <text x="32" y="33" font-family="monospace" font-size="18" font-weight="700" fill="#f4f6ff">CINE<tspan fill="#7ea2ff">VAULT</tspan></text>
+  <g font-family="sans-serif" font-size="13" fill="#9fb0e6"><text x="360" y="32">Home</text><text x="420" y="32">Genres</text><text x="490" y="32">Add Movie</text></g>
+  <rect x="610" y="14" width="150" height="26" rx="13" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".12"/>
+  <text x="630" y="32" font-family="sans-serif" font-size="12" fill="#8fa2dc">Search movies…</text>
+  <!-- hero banner -->
+  <rect x="32" y="68" width="736" height="210" rx="18" fill="url(#hero)"/>
+  <rect x="32" y="68" width="736" height="210" rx="18" fill="url(#spot)"/>
+  <g opacity=".35"><path d="M520 278 L610 120 L700 278Z" fill="#c7d4ff"/><circle cx="610" cy="150" r="46" fill="#e0e8ff" opacity=".6"/></g>
+  <rect x="64" y="104" width="64" height="22" rx="11" fill="#7ea2ff" fill-opacity=".25" stroke="#9db4ff" stroke-opacity=".6"/>
+  <text x="96" y="119" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#dbe4ff" font-weight="600">FEATURED</text>
+  <text x="64" y="176" font-family="sans-serif" font-size="40" font-weight="800" fill="#ffffff">Midnight Horizon</text>
+  <text x="64" y="204" font-family="sans-serif" font-size="14" fill="#c7d4ff">Fictional title · Sci-Fi · 2h 08m · ★ 8.1</text>
+  <rect x="64" y="226" width="116" height="34" rx="17" fill="#7ea2ff"/>
+  <path d="M86 236 l12 7 -12 7z" fill="#0a0a14"/><text x="108" y="248" font-family="sans-serif" font-size="13" font-weight="700" fill="#0a0a14">Details</text>
+  <g fill="#ffffff"><circle cx="372" cy="262" r="4"/><circle cx="388" cy="262" r="4" opacity=".4"/><circle cx="404" cy="262" r="4" opacity=".4"/></g>
+  <!-- poster row -->
+  <text x="32" y="312" font-family="sans-serif" font-size="16" font-weight="700" fill="#f4f6ff">Trending now</text>
+  <g font-family="sans-serif" font-weight="700">
+    <g transform="translate(32,324)"><rect width="132" height="150" rx="12" fill="url(#p1)"/><circle cx="66" cy="62" r="26" fill="#fff" opacity=".15"/><text x="12" y="126" font-size="13" fill="#fff">Ember Road</text><text x="12" y="141" font-size="10" fill="#ffd9d0" font-weight="500">★ 7.6</text></g>
+    <g transform="translate(176,324)"><rect width="132" height="150" rx="12" fill="url(#p2)"/><path d="M20 70 Q66 20 112 70" stroke="#fff" stroke-opacity=".3" stroke-width="6" fill="none"/><text x="12" y="126" font-size="13" fill="#fff">Blue Static</text><text x="12" y="141" font-size="10" fill="#d0f4ff" font-weight="500">★ 8.0</text></g>
+    <g transform="translate(320,324)"><rect width="132" height="150" rx="12" fill="url(#p3)"/><rect x="40" y="30" width="52" height="62" rx="26" fill="#fff" opacity=".14"/><text x="12" y="126" font-size="13" fill="#fff">The Quiet Orbit</text><text x="12" y="141" font-size="10" fill="#e6dcff" font-weight="500">★ 7.9</text></g>
+    <g transform="translate(464,324)"><rect width="132" height="150" rx="12" fill="url(#p4)"/><circle cx="66" cy="60" r="30" fill="#fff" opacity=".18"/><text x="12" y="126" font-size="13" fill="#fff">Golden Hour</text><text x="12" y="141" font-size="10" fill="#ffe9c0" font-weight="500">★ 7.2</text></g>
+    <g transform="translate(608,324)"><rect width="132" height="150" rx="12" fill="url(#p5)"/><path d="M30 90 L66 30 L102 90Z" fill="#fff" opacity=".16"/><text x="12" y="126" font-size="13" fill="#fff">Last Canopy</text><text x="12" y="141" font-size="10" fill="#d1fae5" font-weight="500">★ 8.4</text></g>
+  </g>
+</svg>

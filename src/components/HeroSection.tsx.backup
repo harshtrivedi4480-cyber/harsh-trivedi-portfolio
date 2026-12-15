@@ -1,0 +1,106 @@
+            <div className="relative aspect-square w-full max-w-[470px]">
+              {/* Rotating rings */}
+              <motion.div
+                aria-hidden="true"
+                className="absolute inset-[5%] rounded-full border border-dashed border-primary/25"
+                animate={reduceMotion ? undefined : { rotate: -360 }}
+                transition={{ duration: 55, repeat: Infinity, ease: "linear" }}
+              />
+              <motion.div
+                aria-hidden="true"
+                className="absolute inset-[12%] rounded-full border border-cyan-300/15"
+                animate={reduceMotion ? undefined : { rotate: 360 }}
+                transition={{ duration: 38, repeat: Infinity, ease: "linear" }}
+              />
+              <div className="absolute inset-[19%] rounded-full bg-primary/15 blur-[65px]" />
+
+              {/* Orbit markers */}
+              <motion.span
+                aria-hidden="true"
+                className="absolute left-[15%] top-[24%] h-3 w-3 rounded-full bg-cyan-300 shadow-[0_0_22px_rgba(103,232,249,0.9)]"
+                animate={reduceMotion ? undefined : { y: [0, -13, 0], opacity: [0.6, 1, 0.6] }}
+                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+              />
+              <motion.span
+                aria-hidden="true"
+                className="absolute right-[13%] top-[35%] h-2.5 w-2.5 rounded-full bg-primary shadow-[0_0_20px_hsl(217_100%_64%/0.9)]"
+                animate={reduceMotion ? undefined : { y: [0, 15, 0], opacity: [0.5, 1, 0.5] }}
+                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+              />
+              <motion.span
+                aria-hidden="true"
+                className="absolute bottom-[19%] left-[25%] h-2 w-2 rounded-full bg-cyan-200 shadow-[0_0_18px_rgba(103,232,249,0.9)]"
+                animate={reduceMotion ? undefined : { scale: [1, 1.7, 1] }}
+                transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
+              />
+
+              {/* Photo frame */}
+              <motion.div
+                className="absolute inset-[22%] overflow-hidden rounded-full border border-primary/50 bg-card shadow-[0_0_0_10px_hsl(217_100%_64%/0.04),0_0_70px_hsl(217_100%_64%/0.25)]"
+                animate={reduceMotion ? undefined : { y: [0, -9, 0] }}
+                transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+              >
+                <div className="absolute inset-0 z-10 rounded-full ring-1 ring-inset ring-white/15" />
+                <img
+                  src="/images/harsh-profile.webp"
+                  alt="Portrait of Harsh Trivedi"
+                  className="h-full w-full object-cover object-top"
+                  fetchPriority="high"
+                />
+                <div className="absolute inset-x-0 bottom-0 z-10 h-1/4 bg-gradient-to-t from-background/35 to-transparent" />
+              </motion.div>
+
+              {/* Floating info panels */}
+              <motion.div
+                className="absolute left-0 top-[20%] rounded-2xl border border-primary/25 bg-card/75 px-3.5 py-3 shadow-xl backdrop-blur-xl sm:left-1"
+                animate={reduceMotion ? undefined : { y: [0, -8, 0] }}
+                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+              >
+                <div className="flex items-center gap-2">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary/15 text-primary">
+                    <Code2 className="h-4 w-4" />
+                  </span>
+                  <span>
+                    <span className="block text-[10px] text-muted-foreground">Building with</span>
+                    <span className="block text-xs font-bold text-foreground">Modern Tech</span>
+                  </span>
+                </div>
+              </motion.div>
+
+              <motion.div
+                className="absolute bottom-[17%] right-0 rounded-2xl border border-cyan-300/20 bg-card/80 px-3.5 py-3 shadow-xl backdrop-blur-xl sm:right-0"
+                animate={reduceMotion ? undefined : { y: [0, 9, 0] }}
+                transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 0.7 }}
+              >
+                <div className="flex items-center gap-2">
+                  <span className="relative flex h-2.5 w-2.5">
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
+                    <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
+                  </span>
+                  <span className="text-xs font-semibold text-foreground">Always Learning</span>
+                </div>
+                <p className="mt-1 pl-4 text-[10px] text-muted-foreground">Creating. Improving. Growing.</p>
+              </motion.div>
+
+              <div className="absolute bottom-[5%] left-1/2 -translate-x-1/2 font-mono text-[9px] tracking-[0.35em] text-primary/60">
+                {"<"} BUILD • CREATE • INNOVATE {"/>"}
+              </div>
+            </div>
+          </motion.div>
+        </div>
+
+        {/* Scroll cue */}
+        <motion.div
+          className="mt-8 hidden items-center justify-center gap-2 text-[10px] font-mono uppercase tracking-[0.3em] text-muted-foreground/70 md:flex"
+          animate={reduceMotion ? undefined : { y: [0, 6, 0] }}
+          transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
+        >
+          <ArrowDown className="h-3.5 w-3.5 text-primary" />
+          Scroll to explore
+        </motion.div>
+      </div>
+    </section>
+  );
+};
+
+export default HeroSection;
